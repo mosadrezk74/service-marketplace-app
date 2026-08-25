@@ -1,0 +1,43 @@
+<?php
+
+return [
+    'hr_service' => 'Human Resource Service',
+    'hr_services' => 'Human Resource Services',
+    'services' => 'Services',
+
+    'basic_data' => 'Basic Data',
+    'job_details' => 'Job Details',
+    'job_responsibilities' => 'Responsibilities',
+    'job_requirements' => 'Requirements',
+    'job_advantages' => 'Advantages',
+
+    'package' => 'Package',
+    'service_name_ar' => 'Service Name (Arabic)',
+    'service_name_en' => 'Service Name (English)',
+    'service_image' => 'Service Image',
+    'job_title_ar' => 'Job Title (Arabic)',
+    'job_title_en' => 'Job Title (English)',
+    'location_ar' => 'Location (Arabic)',
+    'location_en' => 'Location (English)',
+    'job_type' => 'Job Type',
+    'job_description_ar' => 'Job Description (Arabic)',
+    'job_description_en' => 'Job Description (English)',
+    'responsibilities_ar' => 'Responsibilities (Arabic)',
+    'responsibilities_en' => 'Responsibilities (English)',
+    'requirements_ar' => 'Requirements (Arabic)',
+    'requirements_en' => 'Requirements (English)',
+    'advantages_ar' => 'Advantages (Arabic)',
+    'advantages_en' => 'Advantages (English)',
+    'item' => 'Title',
+
+    'full_time' => 'Full Time',
+    'part_time' => 'Part Time',
+    'remotely' => 'Remotely',
+    'salary'=>'Salary',
+    'image' => 'Image',
+    'name' => 'Name',
+    'created_at' => 'Created At',
+    'description_ar'=>'Description (Arabic)',
+    'description_en'=>'Description (English)',
+    'status'=>'Status',
+];

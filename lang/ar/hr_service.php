@@ -1,0 +1,43 @@
+<?php
+
+return [
+    'hr_service' => 'خدمة الموارد البشرية',
+    'hr_services' => 'خدمات الموارد البشرية',
+    'services' => 'الخدمات',
+
+    'basic_data' => 'البيانات الأساسية',
+    'job_details' => 'تفاصيل الوظيفة',
+    'job_responsibilities' => 'المسؤوليات',
+    'job_requirements' => 'المتطلبات',
+    'job_advantages' => 'المزايا',
+
+    'package' => 'الباقة',
+    'service_name_ar' => 'اسم الخدمة (عربي)',
+    'service_name_en' => 'اسم الخدمة (إنجليزي)',
+    'service_image' => 'صورة الخدمة',
+    'job_title_ar' => 'المسمى الوظيفي (عربي)',
+    'job_title_en' => 'المسمى الوظيفي (إنجليزي)',
+    'location_ar' => 'الموقع (عربي)',
+    'location_en' => 'الموقع (إنجليزي)',
+    'job_type' => 'نوع الوظيفة',
+    'job_description_ar' => 'وصف الوظيفة (عربي)',
+    'job_description_en' => 'وصف الوظيفة (إنجليزي)',
+    'responsibilities_ar' => 'المسؤوليات (عربي)',
+    'responsibilities_en' => 'المسؤوليات (إنجليزي)',
+    'requirements_ar' => 'المتطلبات (عربي)',
+    'requirements_en' => 'المتطلبات (إنجليزي)',
+    'advantages_ar' => 'المزايا (عربي)',
+    'advantages_en' => 'المزايا (إنجليزي)',
+    'item' => 'عنوان',
+    'salary'=>'الراتب',
+    'full_time' => 'دوام كامل',
+    'part_time' => 'دوام جزئي',
+    'remotely' => 'عن بُعد',
+
+    'image' => 'الصورة',
+    'name' => 'الاسم',
+    'created_at' => 'تاريخ الإنشاء',
+    'description_ar'=>'وصف الخدمة (عربي)',
+    'description_en'=>'وصف الخدمة (إنجليزي)',
+    'status'=>'الحالة',
+];
